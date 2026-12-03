@@ -1,0 +1,15 @@
+Career Venture Lab ROB-POWER — Stage 2 automated test results
+
+Command: python -m pytest -q -p no:cacheprovider
+Result: 16 passed
+
+Coverage includes:
+- Stage 1 monthly fixture math, ledger, snapshot, and validation regression tests.
+- Three-month Report Center reconciliation.
+- Marketing campaign cost, pending/approved behavior, explicit launch, and duplicate-launch prevention.
+- Recommendation team/pathway/snapshot/version validation and explicit approval.
+- Decision and accepted-simulation before/after snapshots, state-version increments, and ledger integrity.
+- Distinct add-on offering cost/capacity rules and duplicate-revenue prevention.
+- Version 2 snapshot export/import.
+
+Runtime limitation: Streamlit is listed in requirements.txt but was not installed in this build environment, so the Streamlit UI was not launched here. Python compilation and the automated tests completed successfully.
